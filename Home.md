@@ -98,8 +98,8 @@ Maak een interactief kunstwerk met geluid.
 
 
 Technieken:
-*https://tonejs.github.io/examples/
-* Sonic pi 
+*[https://tonejs.github.io/examples/]
+* [Sonic pi ]
 *[https://processing.org/reference/libraries/sound/index.html]
 *[https://www.youtube.com/watch?v=2jYpAamxb-8]
 *[https://www.youtube.com/watch?v=ZCcpWzhekEY]
