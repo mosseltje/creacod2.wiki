@@ -1,5 +1,5 @@
-Welcome to the creacod2 wiki!
-# CREACOD2 P1-GALLERY ONLINE
+
+# # CREACOD2 GALLERY ONLINE
 
 
 ## Opdracht 1  
@@ -28,7 +28,7 @@ Vertel:
 * Welke ontwerp keuzes heb je gemaakt? Denk aan typografie, kleur, structuur, vorm.
 
 ## Opdracht 2
-![](https://github.com/mosseltje/creacod2/blob/main/download%20(12).webp)
+![download (12) copy](https://github.com/user-attachments/assets/b562ada7-08e4-4963-a660-ed687c824041)
 Gebruik https://qql.art/create om :
 * 2 Werken te genereren die passen bij de beschrijving.
 * 1 Zelfportret + beschrijving
@@ -113,3 +113,4 @@ inspiratie:
 *[Norah Lorway]{https://vimeo.com/norahlorway}
 
 ``
+
