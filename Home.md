@@ -1,5 +1,5 @@
 Welcome to the creacod2 wiki!
-
+![](https://github.com/mosseltje/creacod2/blob/main/Screenshot%202025-08-04%20at%2017.37.08.png)
 # CREACOD2 P1-GALLERY ONLINE
 Een museumproduct is een voorwerp of dienst die speciaal gemaakt is om te verkopen of gebruiken in of rond een museum. Het is vaak geïnspireerd op de collectie, het gebouw of het verhaal van het museum.
 
@@ -18,6 +18,8 @@ Soms is het puur commercieel (om geld te verdienen), soms ook educatief (om mens
 Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
 [https://github.com/mosseltje/creacod2/wiki/Webtechnieken](Webtechnieken )
 
+
+## Opdracht 2
 Gebruik https://qql.art/create om :
 * 2 Werken te genereren die passen bij de beschrijving.
 * 1 Zelfportret + beschrijving
