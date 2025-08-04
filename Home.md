@@ -98,6 +98,8 @@ Technieken:
 * Sonic pi 
 *[https://processing.org/reference/libraries/sound/index.html]
 *[https://www.youtube.com/watch?v=2jYpAamxb-8]
+*[https://www.youtube.com/watch?v=ZCcpWzhekEY]
+*[https://strudel.cc/#JDogcygiW2JkIDxoaCBvaD5dKjIiKS5iYW5rKCJ0cjkwOSIpLmRlYyguNCk%3D]
 
 
 inspiratie
