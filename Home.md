@@ -73,10 +73,26 @@ Onderzoek minimaal 3 verschillende museums en hun websites, maak screenshots van
 
 Beschrijf kort waarom deze dingen je opvallen.
 
-## Opdracht 4
+## Opdracht 5
 Verwerk je onderzoek in je ontwerp, doe minimaal 2 aanpassingen. 
 
-## Opdracht 5
+## Opdracht 6
 Realiseer je online museum in code. 
+
+## Opdracht 7
+![](https://timrodenbroeker.de/wp-content/uploads/2022/06/circular.gif)
+[https://www.youtube.com/watch?v=Cm_SzDlQ2cM&list=PLBLV84VG7Md9oO4MUOhyqz7gBFOzx8XIw]
+
+Experimenteer met generatieve code, 
+
+## Opdracht 8
+Je bezoekers hebben een toegangskaartje nodig, dit toegangskaartje maken we onderdeel van de museum ervaring door het als kunstwerk te ontwerpen.
+
+* Bedenk en codeer een manier van entreekaartjes uitgeven/bijhouden.
+* Maak de kaartjes kunst bijv. door interactiveit, analoog en digitaal te combineren, elk kaartje anders te maken, onzichtbare technologie "magie" toe te voegen, puzzels, verborgen boodschapen, animatie etc. 
+
+
+
+
 
 
