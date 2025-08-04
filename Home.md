@@ -11,6 +11,7 @@ Voorbeelden
 [https://gallery.institute/itsniceouthere/]
 [https://www.newrafael.com/exhibitions/]
 [https://vasilis.nl/bot/]
+[https://mcachicago.org/]
 
 
 ## Opdracht 2 15 min
@@ -89,6 +90,17 @@ Je bezoekers hebben een toegangskaartje nodig, dit toegangskaartje maken we onde
 
 
 
+## Opdracht 9
+Maak een interactief kunstwerk met geluid.
 
+Technieken:
+*https://tonejs.github.io/examples/
+* Sonic pi 
+*[https://processing.org/reference/libraries/sound/index.html]
+*[https://www.youtube.com/watch?v=2jYpAamxb-8]
+
+
+inspiratie
+*[https://vimeo.com/norahlorway]
 
 ``
