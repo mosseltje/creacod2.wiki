@@ -12,11 +12,26 @@ Voorbeelden van museumproducten:
 Soms is het puur commercieel (om geld te verdienen), soms ook educatief (om mensen iets te leren). Meestal is het allebei. Het doel is om bezoekers iets mee te geven — een herinnering, kennis of inspiratie.
 
 
-## Opdracht 1
+## Opdracht 1 - 30 min
 
 Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
-[https://github.com/mosseltje/creacod2/wiki/Webtechnieken](Webtechnieken )
 
+[https://github.com/mosseltje/creacod2/wiki/Webtechnieken](Webtechnieken )
+Voorbeelden
+[https://gallery.institute/itsniceouthere/]
+[https://www.newrafael.com/exhibitions/]
+[https://vasilis.nl/bot/]
+
+
+## Opdracht 2 15 min
+
+Presenteer je ontwerp in 3 minuten aan 3 medestudenten(Waar je tijdens het maken niet naast hebt gezeten), laat 1 van de klasgenoten je elevator pitch opnemen en lever deze in met je ontwerp. 
+
+Vertel:
+* Wat is het?
+* Welke keuzes heb je gemaakt?
+* Wat maakt het bijzonder en echt jou online museum?
+* Welke ontwerp keuzes heb je gemaakt? Denk aan typografie, kleur, structuur, vorm.
 
 ## Opdracht 2
 ![](https://github.com/mosseltje/creacod2/blob/main/download%20(12).webp)
@@ -53,11 +68,15 @@ Beantwoord deze vragen:
 
 
 
-## Opdracht 3
+## Opdracht 4
 Onderzoek minimaal 3 verschillende museums en hun websites, maak screenshots van dingen die je opvallen en verwerk deze in een moodboard.
 
 Beschrijf kort waarom deze dingen je opvallen.
 
 ## Opdracht 4
-Maak je eigen online museum website, we gaan deze in de loop van de periode vullen met werk
+Verwerk je onderzoek in je ontwerp, doe minimaal 2 aanpassingen. 
+
+## Opdracht 5
+Realiseer je online museum in code. 
+
 
