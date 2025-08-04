@@ -17,7 +17,7 @@ Soms is het puur commercieel (om geld te verdienen), soms ook educatief (om mens
 ## Opdracht 1
 
 Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
-`link naar webtechniekn`
+[https://github.com/mosseltje/creacod2/wiki/Webtechnieken](Webtechnieken )
 
 Gebruik https://qql.art/create om :
 * 2 Werken te genereren die passen bij de beschrijving.
