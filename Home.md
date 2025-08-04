@@ -83,7 +83,12 @@ Realiseer je online museum in code.
 ![](https://timrodenbroeker.de/wp-content/uploads/2022/06/circular.gif)
 [https://www.youtube.com/watch?v=Cm_SzDlQ2cM&list=PLBLV84VG7Md9oO4MUOhyqz7gBFOzx8XIw]
 
-Experimenteer met generatieve code, 
+Schrijf code om generatieve kunst mee te maken, je kan p5, processing, python etc gebruiken, bedenk eerst wat je wilt genereren en ga dan op onderzoek, hoe maak je zoiets? 
+ 
+Inspiratie
+* https://openprocessing.org/discover/#/generativeart
+* https://natureofcode.com/
+* https://www.tylerxhobbs.com/
 
 ## Opdracht 8
 Je bezoekers hebben een toegangskaartje nodig, dit toegangskaartje maken we onderdeel van de museum ervaring door het als kunstwerk te ontwerpen.
