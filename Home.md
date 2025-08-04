@@ -13,7 +13,6 @@ Voorbeelden van museumproducten:
 Soms is het puur commercieel (om geld te verdienen), soms ook educatief (om mensen iets te leren). Meestal is het allebei. Het doel is om bezoekers iets mee te geven — een herinnering, kennis of inspiratie.
 
 
-
 ## Opdracht 1
 
 Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
