@@ -1,0 +1,61 @@
+Welcome to the creacod2 wiki!
+
+# CREACOD2 P1-GALLERY ONLINE
+Een museumproduct is een voorwerp of dienst die speciaal gemaakt is om te verkopen of gebruiken in of rond een museum. Het is vaak geïnspireerd op de collectie, het gebouw of het verhaal van het museum.
+
+Voorbeelden van museumproducten:
+	•	Een boek over een tentoonstelling
+	•	Een mok met een schilderij van Van Gogh
+	•	Een poster of magneet met kunst erop
+	•	Een kinderpakket met een speurtocht
+	•	Een app met extra uitleg over de kunstwerken
+
+Soms is het puur commercieel (om geld te verdienen), soms ook educatief (om mensen iets te leren). Meestal is het allebei. Het doel is om bezoekers iets mee te geven — een herinnering, kennis of inspiratie.
+
+
+
+## Opdracht 1
+
+Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
+`link naar webtechniekn`
+
+Gebruik https://qql.art/create om :
+* 2 Werken te genereren die passen bij de beschrijving.
+* 1 Zelfportret + beschrijving
+
+Werk 1:
+dit werk lijkt op natuurlijke structuren: groeipatronen, windstromen, golven of zwermen. Maar onder die ogenschijnlijke chaos zit een systeem. De kunstenaars kijken naar ritme, herhaling en vormontwikkeling zoals we die kennen uit de natuur: een varenblad, een zwerm vogels, of kringen in water. Ze gebruiken beeldende technieken zoals gelaagdheid, herhaling met variatie, en opbouw in series. Veel kunstenaars in deze traditie halen inspiratie uit de Art Nouveau, biologische illustratie of de observatie van ritme in het dagelijks leven.
+
+Werk 2:
+In dit werk bepaalt de kunstenaar niet alles zelf: het algoritme maakt keuzes, en fouten worden geaccepteerd. Wat eerst bedoeld was als rechte lijnen, wordt verstoord door ruis of willekeur. De kunstenaar laat zien dat er schoonheid zit in chaos en dat foutcode niet per se fout is. Toeval wordt hier geen probleem, maar een medespeler in het proces.
+
+Werk 3:
+Zelfportret gemaakt met de generator, zelf geschreven beschrijving in 5 steekwoorden + Afbeelding analyse door een AI model.
+
+
+
+
+## Opdracht 2
+
+Link: https://www.rijksmuseum.nl/nl/collectie/eregalerij
+
+Vul de online eregalerij van het rijksmuseum met kunst die je aanspreekt, maak screenshots van de werken in de ruimte en vertel waarom je dit werk heb gekozen. Kies minimaal 4 werken uit en plaats ze in de "online ruimte".
+
+Beantwoord deze vragen:
+
+* Dit kunstwerk roept bij mij het gevoel op van __________, omdat __________.
+* De kunstenaar heeft gekozen voor __________ (vorm/kleur/materiaal), wat volgens mij betekent __________.
+* Als ik één ding in dit kunstwerk mocht veranderen, zou ik __________, omdat __________.
+* Dit kunstwerk doet me denken aan __________, omdat __________.
+* Ik denk dat de kunstenaar met dit werk wil zeggen dat __________, en dat merk ik aan __________.## ## 
+
+
+
+## Opdracht 3
+Onderzoek minimaal 3 verschillende museums en hun websites, maak screenshots van dingen die je opvallen en verwerk deze in een moodboard.
+
+Beschrijf kort waarom deze dingen je opvallen.
+
+## Opdracht 4
+Maak je eigen online museum website, we gaan deze in de loop van de periode vullen met werk
+
