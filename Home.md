@@ -1,13 +1,13 @@
 
-# # CREACOD2 GALLERY ONLINE
+ # CREACOD2 GALLERY ONLINE
 
 
 ## Opdracht 1  
-__30 min_
+_30 min_
 
 Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
 
-[https://github.com/mosseltje/creacod2/wiki/Webtechnieken](Webtechnieken )
+
 Voorbeelden
 [https://gallery.institute/itsniceouthere/]
 [https://www.newrafael.com/exhibitions/]
@@ -15,9 +15,13 @@ Voorbeelden
 [https://mcachicago.org/]
 *[https://artsandculture.google.com/partner/moma-the-museum-of-modern-art?hl=en]
 
+[Webtechnieken]{https://github.com/mosseltje/creacod2/wiki/Webtechnieken}
 
 
-## Opdracht 2 15 min
+
+## Opdracht 2 
+_15 min_
+
 
 Presenteer je ontwerp in 3 minuten aan 3 medestudenten(Waar je tijdens het maken niet naast hebt gezeten), laat 1 van de klasgenoten je elevator pitch opnemen en lever deze in met je ontwerp. 
 
@@ -33,18 +37,19 @@ Gebruik https://qql.art/create om :
 * 2 Werken te genereren die passen bij de beschrijving.
 * 1 Zelfportret + beschrijving
 
-Werk 1:
+**Werk 1:**
 dit werk lijkt op natuurlijke structuren: groeipatronen, windstromen, golven of zwermen. Maar onder die ogenschijnlijke chaos zit een systeem. De kunstenaars kijken naar ritme, herhaling en vormontwikkeling zoals we die kennen uit de natuur: een varenblad, een zwerm vogels, of kringen in water. Ze gebruiken beeldende technieken zoals gelaagdheid, herhaling met variatie, en opbouw in series. Veel kunstenaars in deze traditie halen inspiratie uit de Art Nouveau, biologische illustratie of de observatie van ritme in het dagelijks leven.
 
-Werk 2:
+**Werk 2:**
 In dit werk bepaalt de kunstenaar niet alles zelf: het algoritme maakt keuzes, en fouten worden geaccepteerd. Wat eerst bedoeld was als rechte lijnen, wordt verstoord door ruis of willekeur. De kunstenaar laat zien dat er schoonheid zit in chaos en dat foutcode niet per se fout is. Toeval wordt hier geen probleem, maar een medespeler in het proces.
 
-Werk 3:
+**Werk 3:**
 Zelfportret gemaakt met de generator, zelf geschreven beschrijving in 5 steekwoorden + Afbeelding analyse door een AI model.
 
 
 
 ## Opdracht 3
+_20 min_
 ![](https://github.com/mosseltje/creacod2/blob/main/Screenshot%202025-08-04%20at%2017.37.08.png)
 
 
@@ -63,11 +68,13 @@ Beantwoord deze vragen:
 
 
 ## Opdracht 4
+_20 min_
 Onderzoek minimaal 3 verschillende museums en hun websites, maak screenshots van dingen die je opvallen en verwerk deze in een moodboard.
 
 Beschrijf kort waarom deze dingen je opvallen.
 
 ## Opdracht 5
+_20 min_
 Verwerk je onderzoek in je ontwerp, doe minimaal 2 aanpassingen. 
 
 ## Opdracht 6
@@ -87,8 +94,8 @@ Inspiratie
 ## Opdracht 8
 Je bezoekers hebben een toegangskaartje nodig, dit toegangskaartje maken we onderdeel van de museum ervaring door het als kunstwerk te ontwerpen.
 
-* Bedenk en codeer een manier van entreekaartjes uitgeven/bijhouden.
-* Maak de kaartjes kunst bijv. door interactiveit, analoog en digitaal te combineren, elk kaartje anders te maken, onzichtbare technologie "magie" toe te voegen, puzzels, verborgen boodschapen, animatie etc. 
+* Bedenk en codeer een manier van entreekaartjes uitgeven/bijhouden op je website.
+* Maak de kaartjes kunst bijv. door interactiveitt, analoog en digitaal te combineren, elk kaartje anders te maken, onzichtbare technologie "magie" toe te voegen, puzzels, verborgen boodschapen, animatie etc. 
 
 
 
@@ -97,9 +104,8 @@ Je bezoekers hebben een toegangskaartje nodig, dit toegangskaartje maken we onde
 Maak een interactief kunstwerk met geluid.
 
 
-
 Technieken:
-*[https://tonejs.github.io/examples/]
+*[](https://tonejs.github.io/examples/)
 * [Sonic pi ]
 *[https://processing.org/reference/libraries/sound/index.html]
 *[https://www.youtube.com/watch?v=2jYpAamxb-8]
