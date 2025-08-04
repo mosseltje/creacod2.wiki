@@ -1,15 +1,5 @@
 Welcome to the creacod2 wiki!
 # CREACOD2 P1-GALLERY ONLINE
-Een museumproduct is een voorwerp of dienst die speciaal gemaakt is om te verkopen of gebruiken in of rond een museum. Het is vaak geïnspireerd op de collectie, het gebouw of het verhaal van het museum.
-
-Voorbeelden van museumproducten:
-	•	Een boek over een tentoonstelling
-	•	Een mok met een schilderij van Van Gogh
-	•	Een poster of magneet met kunst erop
-	•	Een kinderpakket met een speurtocht
-	•	Een app met extra uitleg over de kunstwerken
-
-Soms is het puur commercieel (om geld te verdienen), soms ook educatief (om mensen iets te leren). Meestal is het allebei. Het doel is om bezoekers iets mee te geven — een herinnering, kennis of inspiratie.
 
 
 ## Opdracht 1 - 30 min
@@ -101,3 +91,4 @@ Je bezoekers hebben een toegangskaartje nodig, dit toegangskaartje maken we onde
 
 
 
+``
