@@ -1,3 +1,54 @@
+D1-K1-W1 – Onderzoekt mogelijkheden voor product met museale meerwaarde
+	1.	De student onderzoekt wat het museum wil vertellen en hoe bezoekers dit nu ervaren.
+De student leert begrijpen waar het museum voor staat, wat de collectie betekent en hoe bezoekers dat beleven.
+	2.	De student onderzoekt wat bezoekers interessant of belangrijk vinden en verzamelt ideeën om daar iets voor te maken.
+Hij praat met bezoekers of doet observaties en bedenkt daarna welke ervaringen of verhalen hij met techniek kan versterken.
+	3.	De student onderzoekt welke digitale of interactieve middelen passen bij het verhaal van het museum.
+Hij bekijkt voorbeelden van creatieve technologie en denkt na hoe dat zou kunnen passen bij zijn eigen project.
+
+⸻
+
+D1-K1-W2 – Maakt ontwerp voor product met museale meerwaarde
+	1.	De student maakt een concept voor een digitaal of interactief ontwerp dat een verhaal of ervaring in het museum versterkt.
+Hij bedenkt hoe bezoekers iets kunnen voelen, doen of leren door interactie, vorm of ruimte.
+	2.	De student maakt een eerste versie (prototype) van zijn idee met programmeer- of ontwerpsoftware.
+Hij gebruikt bijvoorbeeld Processing, Unity, Arduino of webtechnieken om zijn idee te testen of te laten zien.
+	3.	De student test zijn ontwerp bij anderen en past het aan op basis van hun reacties of feedback.
+Hij bekijkt hoe mensen reageren, stelt vragen en verbetert zijn ontwerp zodat het beter werkt of meer aanspreekt.
+
+⸻
+
+D1-K1-W3 – Realiseert het ontwerp voor product met museale meerwaarde
+	1.	De student plant wat er nodig is om zijn ontwerp af te maken en voert dit stap voor stap uit.
+Hij verdeelt zijn werk, regelt materiaal en tijd, en houdt contact met anderen als dat nodig is.
+	2.	De student werkt zijn prototype uit tot een werkend eindproduct dat past in het museum.
+Hij zorgt dat techniek, verhaal en vorm goed samenwerken in de ruimte waar het wordt getoond.
+	3.	De student laat zijn werk zien aan anderen en legt uit wat het doet en waarom hij het zo heeft gemaakt.
+Hij presenteert zijn werk duidelijk, vertelt het verhaal erachter en beantwoordt vragen over zijn keuzes.
+
+
+	•	Inspiratie en ideevorming
+	•	Het toepassen van nieuwe technieken
+	•	Samenwerken met anderen in het ontwerpproces
+
+Deze leeruitkomsten sluiten aan bij de beginsituatie van een student software developer die werkt aan een digitaal of interactief product voor museale meerwaarde (zoals een app, interactieve installatie of AR/VR toepassing).
+
+	1.	De student ontwikkelt een conceptontwerp voor een digitaal product, geïnspireerd door de museale context en actuele technologieën.
+De student laat zien hoe de identiteit van het museum, de collectie of het verhaal als uitgangspunt dient voor de digitale vormgeving en functionaliteit.
+	2.	De student past nieuwe of voor hem onbekende technieken of tools toe in het ontwerp van een werkend prototype.
+De student experimenteert met programmeertalen, libraries of frameworks en onderzoekt actief welke technische middelen geschikt zijn voor het beoogde effect.
+	3.	De student stemt het ontwerp af met betrokkenen en werkt samen in een iteratief proces aan verbetering.
+De student betrekt vakgenoten, opdrachtgevers of gebruikers bij het ontwerp, verwerkt feedback en communiceert helder over voortgang en keuzes.
+
+🔹 Aangepaste leeruitkomsten – D1-K1-W2 voor software developer
+	1.	De student ontwikkelt een conceptontwerp voor een digitaal product, geïnspireerd door de museale context en actuele technologieën.
+De student laat zien hoe de identiteit van het museum, de collectie of het verhaal als uitgangspunt dient voor de digitale vormgeving en functionaliteit.
+	2.	De student past nieuwe of voor hem onbekende technieken of tools toe in het ontwerp van een werkend prototype.
+De student experimenteert met programmeertalen, libraries of frameworks en onderzoekt actief welke technische middelen geschikt zijn voor het beoogde effect.
+	3.	De student stemt het ontwerp af met betrokkenen en werkt samen in een iteratief proces aan verbetering.
+De student betrekt vakgenoten, opdrachtgevers of gebruikers bij het ontwerp, verwerkt feedback en communiceert helder over voortgang en keuzes.
+
+
 ##  D1-K1-W1: Onderzoekt mogelijkheden voor product met museale meerwaarde
 
 
