@@ -104,7 +104,7 @@ Inspiratie
 * https://www.tylerxhobbs.com/
 
 
-``function setup() {`
+```function setup() {`
   `//{!1} This canvas size is used to accommodate the book’s layout but isn’t critical for the examples otherwise.`
   `createCanvas(640, 240);`
   `background(255);`
@@ -115,7 +115,7 @@ Inspiratie
   `stroke(0, 50);`
   `//{!1} Draw a random circle each time through draw().`
   `circle(random(width), random(height), 16);`
-`}``
+`}```
 
 ## Opdracht 8
 _40 min_
@@ -136,7 +136,7 @@ Maak de kaartjes onderdeel van de beleving door bijv:
 
 ## Opdracht 9
 _30 min_
-<img width="250" height="138" alt="Screenshot 2025-08-04 at 23 43 12" src="https://github.com/user-attachments/assets/e42d49fb-a001-473c-b6be-9e2e62be0694" /> <img width="250" height="153" alt="Screenshot 2025-08-04 at 23 06 43" src="https://github.com/user-attachments/assets/8a814ae1-90f2-4fda-8800-cdc9ee7a3257" />
+<img width="250" height="138" alt="Screenshot 2025-08-04 at 23 43 12" src="https://github.com/user-attachments/assets/e42d49fb-a001-473c-b6be-9e2e62be0694" /> ![](<img width="250" height="153" alt="Screenshot 2025-08-04 at 23 06 43" src="https://github.com/user-attachments/assets/8a814ae1-90f2-4fda-8800-cdc9ee7a3257" />)
 Maak een interactief kunstwerk met geluid.
 
 **Technieken:**
