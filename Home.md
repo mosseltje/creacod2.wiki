@@ -1,11 +1,11 @@
 
  # CREACOD2 GALLERY ONLINE
-
+We gaan deze periode een online immersive gallery maken waarin we een eigen gemaakte kunst collectie tonen, we gaan nieuwe technieken onderzoeken en code gebruiken om een interactieve museumervaring te bouwen op het web.   
 
 ## Opdracht 1  
 _30 min_
 
-Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan normale websites, je kan de technieken uit UI/UX gebruiken om een aparte ervaring te creeëren.
+Schets een "online museum" waar we in de loop van de periode jou werk gaan plaatsen. Je bent vrij in vormgeving en stijl, zolang je het maar kan uitleggen waarom dit de juiste vorm is en het bij jou past. Probeer echt iets anders te maken dan een normale website, je kan de technieken uit UI/UX gebruiken om een ervaring te creeëren die bijdraagt aan het overbrengen van het verhaal.
 
 
 Voorbeelden
@@ -20,10 +20,10 @@ Voorbeelden
 
 
 ## Opdracht 2 
-_15 min_
+_15 min_ 
 
-
-Presenteer je ontwerp in 3 minuten aan 3 medestudenten(Waar je tijdens het maken niet naast hebt gezeten), laat 1 van de klasgenoten je elevator pitch opnemen en lever deze in met je ontwerp. 
+Presenteer je ontwerp in twee minuten aan drie medestudenten(Niet aan je buren!) 
+Neem dit gesprek en de feedback op via je telefoon of Imac. 
 
 Vertel:
 * Wat is het?
@@ -31,14 +31,23 @@ Vertel:
 * Wat maakt het bijzonder en echt jou online museum?
 * Welke ontwerp keuzes heb je gemaakt? Denk aan typografie, kleur, structuur, vorm.
 
-## Opdracht 2
+Feedback: medestudent een positieve opmerking en een verbeterpunt aan je ontwerp. 
+
+**Inleveren:** _audiobestand met presentatie en feedback._
+
+
+
+## Opdracht 3
+_20 min_
 ![download (12) copy](https://github.com/user-attachments/assets/b562ada7-08e4-4963-a660-ed687c824041)
-Gebruik https://qql.art/create om :
+
+
+Gebruik https://qql.art/create om:
 * 2 Werken te genereren die passen bij de beschrijving.
 * 1 Zelfportret + beschrijving
 
 **Werk 1:**
-dit werk lijkt op natuurlijke structuren: groeipatronen, windstromen, golven of zwermen. Maar onder die ogenschijnlijke chaos zit een systeem. De kunstenaars kijken naar ritme, herhaling en vormontwikkeling zoals we die kennen uit de natuur: een varenblad, een zwerm vogels, of kringen in water. Ze gebruiken beeldende technieken zoals gelaagdheid, herhaling met variatie, en opbouw in series. Veel kunstenaars in deze traditie halen inspiratie uit de Art Nouveau, biologische illustratie of de observatie van ritme in het dagelijks leven.
+Dit werk lijkt op natuurlijke structuren: groeipatronen, windstromen, golven of zwermen. Maar onder die ogenschijnlijke chaos zit een systeem. De kunstenaars kijken naar ritme, herhaling en vormontwikkeling zoals we die kennen uit de natuur: een varenblad, een zwerm vogels, of kringen in water. Ze gebruiken beeldende technieken zoals gelaagdheid, herhaling met variatie, en opbouw in series. Veel kunstenaars in deze traditie halen inspiratie uit de Art Nouveau, biologische illustratie of de observatie van ritme in het dagelijks leven.
 
 **Werk 2:**
 In dit werk bepaalt de kunstenaar niet alles zelf: het algoritme maakt keuzes, en fouten worden geaccepteerd. Wat eerst bedoeld was als rechte lijnen, wordt verstoord door ruis of willekeur. De kunstenaar laat zien dat er schoonheid zit in chaos en dat foutcode niet per se fout is. Toeval wordt hier geen probleem, maar een medespeler in het proces.
@@ -48,7 +57,7 @@ Zelfportret gemaakt met de generator, zelf geschreven beschrijving in 5 steekwoo
 
 
 
-## Opdracht 3
+## Opdracht 4
 _20 min_
 ![](https://github.com/mosseltje/creacod2/blob/main/Screenshot%202025-08-04%20at%2017.37.08.png)
 
@@ -69,13 +78,13 @@ Beantwoord deze vragen:
 
 ## Opdracht 4
 _20 min_
-Onderzoek minimaal 3 verschillende museums en hun websites, maak screenshots van dingen die je opvallen en verwerk deze in een moodboard.
+Onderzoek minimaal 3 verschillende musea en hun websites, maak screenshots van dingen die je opvallen en verwerk deze in een moodboard.
 
 Beschrijf kort waarom deze dingen je opvallen.
 
 ## Opdracht 5
 _20 min_
-Verwerk je onderzoek in je ontwerp, doe minimaal 2 aanpassingen. 
+Verwerk je onderzoek en de feedback in je ontwerp, doe minimaal 2 aanpassingen. 
 
 ## Opdracht 6
 Realiseer je online museum in code. 
