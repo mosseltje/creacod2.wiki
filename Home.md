@@ -93,7 +93,7 @@ Realiseer je online museum in code.
 ## Opdracht 7
 _30 min_
 ![](https://timrodenbroeker.de/wp-content/uploads/2022/06/circular.gif)
-[https://www.youtube.com/watch?v=Cm_SzDlQ2cM&list=PLBLV84VG7Md9oO4MUOhyqz7gBFOzx8XIw]
+[Generative art](https://www.youtube.com/watch?v=Cm_SzDlQ2cM&list=PLBLV84VG7Md9oO4MUOhyqz7gBFOzx8XIw)
 
 Schrijf code om generatieve kunst mee te maken, je kan p5, processing, python etc gebruiken, bedenk eerst wat je wilt genereren en ga dan op onderzoek, hoe maak je zoiets? 
  
@@ -104,18 +104,18 @@ Inspiratie
 * https://www.tylerxhobbs.com/
 
 
-`function setup() {
-  //{!1} This canvas size is used to accommodate the book’s layout but isn’t critical for the examples otherwise.
-  createCanvas(640, 240);
-  background(255);
-}
+``function setup() {`
+  `//{!1} This canvas size is used to accommodate the book’s layout but isn’t critical for the examples otherwise.`
+  `createCanvas(640, 240);`
+  `background(255);`
+`}`
 
-function draw() {
-  fill(0, 25);
-  stroke(0, 50);
-  //{!1} Draw a random circle each time through draw().
-  circle(random(width), random(height), 16);
-}`
+`function draw() {`
+  `fill(0, 25);`
+  `stroke(0, 50);`
+  `//{!1} Draw a random circle each time through draw().`
+  `circle(random(width), random(height), 16);`
+`}``
 
 ## Opdracht 8
 _40 min_
