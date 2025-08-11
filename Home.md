@@ -157,7 +157,12 @@ Maak een interactief kunstwerk met geluid.
 ## Opdracht 10:
 _30 min_
 
-Gebruik input van de computer, joystick, camera, muis om iets te laten bewegen.
+Gebruik input van de computer, joystick, camera, muis om iets te laten bewegen en veranderen op je scherm.
+
+## opdracht 11
+_30min_
+
+Gebruik code om een zelfportret te maken bestaande uit losse elementen
 
 
 
